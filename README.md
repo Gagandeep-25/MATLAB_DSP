@@ -1,4 +1,35 @@
-# MATLAB Digital Signal Processing (DSP) Projects
+# MATLAB · AM and FM signal recovery
+
+`MATLAB` · `DSP` · `MODULATION`
+
+MATLAB experiment comparing amplitude and frequency modulation and signal recovery.
+
+## How it works
+
+The script sets a nominal 100 kHz sample rate and a 10 kHz carrier. The AM path smooths the rectified waveform with an odd-length window. Run project.m in MATLAB and inspect the recovered waveforms.
+
+**Message → Modulation → Demodulation**
+
+[Start with the source](AM_FM_modulation_demodulation/project.m)
+
+## Suggested validation
+
+Check the sample interval against 10 microseconds and measure RMS recovery error after aligning filter delay.
+
+## Review note
+
+linspace includes both endpoints in Fs times T samples. Use (0:N-1)/Fs with N rounded from Fs times T to obtain the stated sample spacing.
+
+[View the existing project image](AM_FM_modulation_demodulation/Screenshot%202025-10-26%20145159.png)
+
+---
+
+[Gagandeep L S](https://github.com/Gagandeep-25) · [Project files](https://github.com/Gagandeep-25/MATLAB_DSP)
+
+---
+
+<details>
+<summary>Original project notes and supporting material</summary>
 
 ## Overview
 
@@ -229,3 +260,5 @@ Gagandeep-25
 ---
 
 **Note:** These DSP projects serve as both standalone signal processing tools and foundation for VLSI implementation. Many algorithms can be converted to hardware (FPGA/ASIC) for real-time processing applications.
+
+</details>
